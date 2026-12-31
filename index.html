@@ -3,8 +3,27 @@
 <style>
 *{box-sizing:border-box}body{margin:auto;width:min(1160px,90%);background:#f7f8fc;color:#101e37;font:16px/1.55 Arial,sans-serif}nav,header,.row,footer{display:flex;align-items:center;gap:28px}nav{height:82px;border-bottom:1px solid #cad2df;font-size:14px}a{text-decoration:none;color:inherit}a:hover,button:hover{color:#315dec}nav b{margin-right:auto;font:bold 28px Georgia;letter-spacing:-2px}header{min-height:570px;padding:72px 0;position:relative}header div{width:54%}canvas{position:absolute;right:-3%;width:52%;z-index:-1}small,.tag{font:12px/1.6 Menlo,monospace;letter-spacing:1px;color:#2450cc}h1,h2{font:normal clamp(64px,8vw,112px)/1 Georgia;letter-spacing:-.065em;margin:22px 0}i{color:#315dec}h2{font-size:clamp(39px,5vw,67px);margin:10px 0 38px}p{color:#495970;max-width:55ch}header p{font-size:19px;max-width:43ch;margin:24px 0 36px}.cta,article a{background:#244fd7;color:white;padding:14px 21px;display:inline-block;border-radius:6px;margin-right:18px}.cta:hover,article a:hover{background:#143695;color:white}section,footer{border-top:1px solid #cad2df;padding:56px 0}.row{align-items:stretch}aside{flex:4}article{flex:5;background:#101f3d;padding:32px;color:white;border-radius:15px}article p{color:#ccd7eb}article small{color:#99baff}button{cursor:pointer;border:none;background:none;color:inherit;text-align:left;width:100%;font:500 18px/1.4 Arial;padding:21px 8px;border-bottom:1px solid #ccd4e1}button[aria-pressed=true]{color:#204cd9;background:#e7edff}button small{margin-right:16px}h3{font-size:24px;line-height:1.25;letter-spacing:-.03em;margin:15px 0}svg{display:block;width:100%;margin:16px 0;background:linear-gradient(#ffffff12 1px,transparent 1px) 0 0/100% 25%}article a{font-size:14px;padding:9px 14px}select{padding:5px;border-radius:4px}#jobs div{display:grid;grid-template-columns:42% auto;align-items:center;border-top:1px solid #ccd4e1;padding:14px 0}footer{justify-content:space-between;flex-wrap:wrap}footer a:first-child{font:clamp(22px,4vw,48px) Georgia}
 @media(max-width:800px){nav{gap:13px;font-size:13px}.row,header,#jobs div{display:block}header div{width:100%}header{padding:55px 0 0}canvas{position:relative;width:100%;right:0}article{margin-top:18px;padding:22px}button{padding:13px 5px;font-size:16px}header p{font-size:17px}section{padding:36px 0}}
+
+.library{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px 22px;margin:30px 0}
+.paper{display:flex;flex-direction:column;background:white;border:1px solid #dae1ec;border-radius:13px;overflow:hidden;transition:box-shadow .2s}
+.paper:hover,.paper:focus-visible{box-shadow:0 10px 30px #14347218}
+.paper figure{display:flex;justify-content:center;align-items:flex-start;height:218px;overflow:hidden;margin:0;background:linear-gradient(135deg,#dce5f4,#eef2f9);padding:24px}
+.paper img{width:78%;box-shadow:0 4px 18px #20345d27;transform:rotate(-3deg);transition:transform .24s}
+.paper:hover img,.paper:focus-visible img{transform:translateY(-7px) rotate(0)}
+.paper:last-child figure{align-items:center;background:#e9e2d7}
+.paper:last-child img{width:98%}
+.paper div{padding:22px;flex:1;display:flex;flex-direction:column}
+.paper h3{font-size:22px;margin:10px 0}
+.paper p{font-size:15px;margin:0 0 20px}
+.paper strong{color:#254ec0;margin-top:auto;font-size:14px}
+#honors img{display:block;width:100%;border-radius:14px}
+.awards{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin-top:26px}
+.awards h3{font:normal 26px Georgia}
+#papers,#honors{scroll-margin-top:16px}
+@media(max-width:900px){.library{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:680px){.library,.awards{grid-template-columns:1fr;gap:15px}nav{flex-wrap:wrap;height:auto;padding:16px 0;gap:12px}nav b{font-size:22px}nav a{font-size:12px}.paper img{max-width:270px}.paper:last-child img{max-width:350px}.awards h3{margin:6px 0}.awards p{margin:5px 0}#honors img{border-radius:6px}}
 </style>
-<nav><b>JL<i>.</i></b><a href="#lab">Projects</a><a href="#jobs">Experience</a><a href="resume.pdf">Résumé ↗</a></nav>
+<nav><b>JL<i>.</i></b><a href="#lab">Projects</a><a href="#jobs">Experience</a><a href="#papers">Papers</a><a href="#honors">Honors</a><a href="resume.pdf">Résumé ↗</a></nav>
 <header><div><small>● OPEN TO SUMMER 2027 INTERNSHIPS</small><h1>Jianing <i>Liu</i></h1>
 <strong>Quantitative Finance &nbsp; / &nbsp; WashU Olin</strong>
 <p>I study how financial models behave when markets change. My work spans corporate credit, systematic investing and AI tools for equity research.</p>
@@ -17,10 +36,40 @@
 <div><h3>Bitrue Singapore<br><small>TECHNOLOGY INTERN · JUL – AUG 2024</small></h3><p>I built Python tools to monitor staking portfolios. I used rolling volatility estimates and quantile regression to set reward thresholds and designed a delta hedge using perpetual futures.</p></div>
 <div><h3>Changxin Investment Management<br><small>INDUSTRY RESEARCH INTERN · JUL – AUG 2023</small></h3><p>I used Python to classify 300+ A-share announcements by sector and potential impact. I calculated abnormal returns around 40+ events and prepared briefings for eight fund managers.</p></div></section>
 <section><small>03 &nbsp; / &nbsp; EDUCATION</small><h2>From economics to finance</h2><div class="row"><div><h3>Washington University in St. Louis</h3><p>Olin Business School · M.S. in Finance, Quantitative Finance<br>Expected December 2027</p></div><div><h3>China University of Geosciences (Wuhan)</h3><p>B.A. in Economics · Sep 2022 – Jul 2026 · GPA 3.97/4.00<br>From May 2023 to June 2026, I used 3,256 observations across 465 companies to study digital transformation and productivity.</p></div></div></section>
-<section><small>04 &nbsp; / &nbsp; ACADEMIC RESEARCH</small><h2>Decisions under uncertainty</h2>
-<div class="row"><div><h3>Crop allocation</h3><small>STOCHASTIC OPTIMIZATION · NOV 2024</small><p>How should farms split acreage when yields and prices move together? I led a team that used Monte Carlo scenarios and genetic algorithms to compare crop plans for 2024–2030, balancing revenue against downside risk.</p></div>
-<div><h3>Interpretable prediction</h3><small>XGBOOST + SHAP · FEB – JUN 2024</small><p>I compared XGBoost with random forests and logistic regression on 11,670 survey records. XGBoost achieved 82.21% accuracy. I used SHAP to examine how age and pension income influenced predictions.</p></div>
-<div><h3>Energy demand</h3><small>FORECASTING + TOPSIS · OCT 2024 – OCT 2025</small><p>I studied how growing demand for AI computing could change electricity use. I paired a Bass diffusion forecast with a ranking of data center locations across 31 provinces.</p></div></div></section>
+<section id="papers"><small>04 &nbsp; / &nbsp; RESEARCH ARCHIVE</small><h2>Papers &amp; projects</h2>
+<p>Open a paper or slide deck in a new tab to explore the original figures, methods and results. Personal details have been removed where needed.</p>
+<div class="library">
+<a class="paper" href="archive/crops.pdf" target="_blank" rel="noopener">
+<figure><img loading="lazy" src="archive/crops.webp" alt=""></figure>
+<div><small>MODELING PAPER · Nov 2024</small><h3>Crop allocation under uncertainty</h3><p>How should farmers allocate land when crop yields and prices move together? I led a team that compared planting plans using stochastic programming, Monte Carlo simulation and genetic algorithms.</p>
+<strong>Chinese · 99 pages &nbsp; PDF ↗</strong></div></a>
+<a class="paper" href="archive/mining.pdf" target="_blank" rel="noopener">
+<figure><img loading="lazy" src="archive/mining.webp" alt=""></figure>
+<div><small>ECONOMICS PAPER · May 2023 – Jun 2026</small><h3>Digital transformation in mining</h3><p>With 3,256 observations from 465 firms, I used the Levinsohn–Petrin method to estimate productivity and examine whether the effects of digital investment spill over to other firms.</p>
+<strong>Chinese · 23 pages &nbsp; PDF ↗</strong></div></a>
+<a class="paper" href="archive/energy.pdf" target="_blank" rel="noopener">
+<figure><img loading="lazy" src="archive/energy.webp" alt=""></figure>
+<div><small>PROJECT REPORT · Oct 2024 – Oct 2025</small><h3>Power demand for AI data centers</h3><p>I combined a Bass diffusion forecast with entropy-weighted TOPSIS to compare potential data center locations across 31 provinces.</p>
+<strong>Chinese · 18 pages &nbsp; PDF ↗</strong></div></a>
+<a class="paper" href="archive/aging.pdf" target="_blank" rel="noopener">
+<figure><img loading="lazy" src="archive/aging.webp" alt=""></figure>
+<div><small>CONFERENCE PAPER</small><h3>Explaining successful aging</h3><p>Our team used SHAP to explain how factors such as age and pension income contributed to XGBoost predictions. This public copy omits personal contact details and one author name.</p>
+<strong>English · 6 pages &nbsp; PDF ↗</strong></div></a>
+<a class="paper" href="archive/statistics.pdf" target="_blank" rel="noopener">
+<figure><img loading="lazy" src="archive/statistics.webp" alt=""></figure>
+<div><small>STATISTICAL MODELING REPORT · Feb – Jun 2024</small><h3>Aging survey analysis</h3><p>The companion competition report covers variable selection, model comparisons and validation on 11,670 survey records.</p>
+<strong>Chinese · 29 pages &nbsp; PDF ↗</strong></div></a>
+<a class="paper" href="archive/helmet.pdf" target="_blank" rel="noopener">
+<figure><img loading="lazy" src="archive/helmet.webp" alt=""></figure>
+<div><small>INNOVATION COMPETITION</small><h3>Smart safety helmet</h3><p>Our team proposed combining satellite, ultra-wideband and inertial positioning with a 3D building model to flag hazardous areas on construction sites.</p>
+<strong>Chinese · 10 selected slides &nbsp; PDF ↗</strong></div></a>
+</div></section>
+<section id="honors"><small>05 &nbsp; / &nbsp; SELECTED RECOGNITION</small><h2>Honors &amp; scholarships</h2>
+<img loading="lazy" width="1600" style="height:auto" src="archive/honors.jpg" alt="A collection of 18 certificates from university programs and competitions, softened for privacy">
+<div class="awards"><div><small>01 / SCHOLARSHIPS</small><h3>Dean’s Scholarship</h3><p>WashU Olin Business School</p><p>President’s Scholarship and Distinguished Professor’s Scholarship at China University of Geosciences (Wuhan)</p></div>
+<div><small>02 / MATHEMATICAL MODELING</small><h3>Huashu Cup First Prize</h3><p>Honorable Mention in the Mathematical Contest in Modeling (MCM)</p></div>
+<div><small>03 / TEAM COMPETITIONS</small><h3>Hubei Silver Award</h3><p>China International College Students’ Innovation Competition · Smart safety helmet</p><p>Hubei Third Prize in collegiate statistical modeling</p></div></div>
+<small>Certificate details are intentionally blurred for privacy.</small></section>
 <footer><a href="mailto:ljianing@wustl.edu">ljianing@wustl.edu ↗</a><a href="https://github.com/camellia127new-hub/camellia127new-hub.github.io">GitHub ↗</a><a href="resume.pdf" download>Download résumé ↓</a></footer>
 <script src="data.js"></script><script>
 const $=s=>document.querySelector(s),c=$('canvas'),ctx=c.getContext('2d')
