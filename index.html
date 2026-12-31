@@ -60,19 +60,42 @@ aside button:hover{transform:translateX(4px)}
 @keyframes draw{from{stroke-dashoffset:1}to{stroke-dashoffset:0}}
 @media(max-width:800px){#motion{top:32px;bottom:auto;right:0;font-size:11px}.signature{margin-top:16px}}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+
+#now,#about,#equities,article{scroll-margin-top:24px}
+.focus-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}
+.focus-grid>a{display:flex;flex-direction:column;padding:26px;background:white;border:1px solid #d7dfeb;border-radius:14px}
+.focus-grid h3{margin:13px 0 0}
+.focus-grid p{margin:12px 0 20px}
+.focus-grid strong,#about a{color:#244fd7;font-size:15px;margin-top:auto}
+.focus-grid>a:hover,.focus-grid>a:focus-visible{background:#edf2ff;border-color:#9caedf}
+#about .row{gap:7%;align-items:start}
+#about .row>div{flex:1}
+#about h3{margin-top:0}
+#about p{font-size:17px}
+#about .interests{font:italic 26px/1.45 Georgia;color:#203962}
+#back{display:inline-block;margin-top:28px;color:#244fd7}
+@media(max-width:900px){nav{flex-wrap:wrap;height:auto;gap:12px 18px;padding:18px 0}nav b{margin-right:10px}}
+@media(max-width:680px){.focus-grid{grid-template-columns:1fr}.focus-grid>a{padding:20px}#about .row>div+div{margin-top:32px}nav{gap:10px 14px}nav b{margin:0}nav a{font-size:13px}nav b a{font-size:23px}}
 </style>
-<div id="progress" aria-hidden="true"></div><nav><b>JL<i>.</i></b><a href="#lab">Projects</a><a href="#jobs">Experience</a><a href="#papers">Papers</a><a href="#honors">Honors</a><a href="resume.pdf">Résumé ↗</a></nav>
+<div id="progress" aria-hidden="true"></div><nav id="top"><b><a href="#top">JL<i>.</i></a></b><a href="#now">Now</a><a href="#about">About</a><a href="#lab">Projects</a><a href="#jobs">Experience</a><a href="#papers">Papers</a><a href="#honors">Honors</a><a href="#contact">Contact</a><a href="resume.pdf">Résumé ↗</a></nav>
 <header><div class="portrait"><img src="portrait.jpg" alt="Jianing Liu" fetchpriority="high"></div><div><small>● OPEN TO SUMMER 2027 INTERNSHIPS</small><h1>Jianing <i>Liu</i></h1>
 <strong>Quantitative Finance &nbsp; / &nbsp; WashU Olin</strong>
-<p>I study how financial models behave when markets change. My work spans corporate credit, systematic investing and AI tools for equity research.</p>
-<div class="connect"><a class="cta" href="#lab">Explore projects ↓</a><a href="https://www.linkedin.com/in/jianing-liu-091583426/zh" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a><a href="#contact">Contact ↓</a></div><span class="signature"><b title="Personality type">ENTJ</b> St. Louis, Missouri</span></div><canvas width="1200" height="920" aria-label="Illustrative wireframe surface"></canvas><button id="motion" hidden>Ⅱ Pause</button></header>
+<p>I’m learning to build automated trading systems and AI research agents. My background spans corporate credit, equity research and portfolio hedging.</p>
+<div class="connect"><a class="cta" href="#lab">Explore projects ↓</a><a href="https://www.linkedin.com/in/jianing-liu-091583426/zh" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a><a href="#now">What I’m learning ↓</a></div><span class="signature"><b title="Personality type">ENTJ</b> St. Louis, Missouri</span></div><canvas width="1200" height="920" aria-label="Illustrative wireframe surface"></canvas><button id="motion" hidden>Ⅱ Pause</button></header>
+<section id="now"><small>NOW &nbsp; / &nbsp; LEARNING IN PUBLIC</small><h2>What I’m working on</h2>
+<div class="focus-grid">
+<a href="#demo-signal"><small>01 / BUILDING</small><h3>Automated trading</h3><p>I’m learning how to turn a forecast into a trading decision. My current question is how much of a signal survives once I account for turnover and fees.</p><strong>Compare trading costs ↓</strong></a>
+<a href="#demo-agent"><small>02 / EXPLORING</small><h3>AI research agents</h3><p>I’m exploring how agents can read financial disclosures, calculate growth and show the exact passages behind each number.</p><strong>Trace a revenue calculation ↓</strong></a>
+<a href="archive/aging.pdf" target="_blank" rel="noopener"><small>03 / STUDYING</small><h3>Machine learning &amp; deep learning</h3><p>Working with XGBoost and SHAP made me curious about how models arrive at predictions. I’m now studying neural networks and deep learning.</p><strong>Read the XGBoost study ↗</strong></a>
+<a href="#equities"><small>04 / RESEARCHING</small><h3>Business models across industries</h3><p>I like comparing how companies make money. What drives margins, where does capital go, and how do those answers change across industries?</p><strong>See my equity research experience ↓</strong></a>
+</div></section>
 <section id="lab"><small>01 &nbsp; / &nbsp; PYTHON + NUMPY</small><h2>Quantitative research</h2>
 <div class="row"><aside></aside><article aria-live="polite"></article></div></section>
 <section id="jobs"><small>02 &nbsp; / &nbsp; INDUSTRY</small><h2>Experience</h2>
 <div><h3>MeetingData<br><small>CO-FOUNDER & TECHNICAL DIRECTOR · SEP 2022 – JUN 2026</small></h3><p>I led development of an AI research platform that made pharmaceutical news, company filings and analyst reports searchable with LangChain and LangGraph.</p></div>
 <div><h3>Shanghai Pudong Development Bank<br><small>CORPORATE BANKING · JAN – FEB 2025</small></h3><p>I assessed liquidity, leverage and interest coverage for 15+ corporate borrowers. I flagged three cases with Z-scores below 1.8 for further review and monitored cash flows across 10+ accounts.</p></div>
 <div><h3>Bitrue Singapore<br><small>TECHNOLOGY INTERN · JUL – AUG 2024</small></h3><p>I built Python tools to monitor staking portfolios. I used rolling volatility estimates and quantile regression to set reward thresholds and designed a delta hedge using perpetual futures.</p></div>
-<div><h3>Changxin Investment Management<br><small>INDUSTRY RESEARCH INTERN · JUL – AUG 2023</small></h3><p>I used Python to classify 300+ A-share announcements by sector and potential impact. I calculated abnormal returns around 40+ events and prepared briefings for eight fund managers.</p></div></section>
+<div id="equities"><h3>Changxin Investment Management<br><small>INDUSTRY RESEARCH INTERN · JUL – AUG 2023</small></h3><p>I used Python to classify 300+ A-share announcements by sector and potential impact. I calculated abnormal returns around 40+ events and prepared briefings for eight fund managers.</p></div></section>
 <section><small>03 &nbsp; / &nbsp; EDUCATION</small><h2>From economics to finance</h2><div class="row"><div><h3>Washington University in St. Louis</h3><p>Olin Business School · M.S. in Finance, Quantitative Finance<br>Expected December 2027</p></div><div><h3>China University of Geosciences (Wuhan)</h3><p>B.A. in Economics · Sep 2022 – Jul 2026 · GPA 3.97/4.00<br>From May 2023 to June 2026, I used 3,256 observations across 465 companies to study digital transformation and productivity.</p></div></div></section>
 <section id="papers"><small>04 &nbsp; / &nbsp; RESEARCH ARCHIVE</small><h2>Papers &amp; projects</h2>
 <p>Open a paper or slide deck in a new tab to explore the original figures, methods and results. Personal details have been removed where needed.</p>
@@ -108,7 +131,11 @@ aside button:hover{transform:translateX(4px)}
 <div><small>02 / MATHEMATICAL MODELING</small><h3>Huashu Cup First Prize</h3><p>Honorable Mention in the Mathematical Contest in Modeling (MCM)</p></div>
 <div><small>03 / TEAM COMPETITIONS</small><h3>Hubei Silver Award</h3><p>China International College Students’ Innovation Competition · Smart safety helmet</p><p>Hubei Third Prize in collegiate statistical modeling</p></div></div>
 <small>Certificate details are intentionally blurred for privacy.</small></section>
-<footer id="contact"><small>06 &nbsp; / &nbsp; CONTACT</small><div><a href="mailto:ljianing@wustl.edu">ljianing@wustl.edu ↗</a></div><a class="phone" href="tel:+8615623726811"><small>CHINA</small>+86 156 2372 6811 ↗</a><div class="socials"><a href="https://www.linkedin.com/in/jianing-liu-091583426/zh" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a><a href="https://github.com/camellia127new-hub/camellia127new-hub.github.io">GitHub ↗</a><a href="resume.pdf" download>Download résumé ↓</a><a href="https://www.instagram.com/ning_jenie/" target="_blank" rel="noopener noreferrer">Instagram @ning_jenie ↗</a><button id="wechat" type="button">WeChat · <span>JNCamella0217</span> · <b aria-live="polite">Copy</b></button></div></footer>
+<section id="about"><small>ABOUT &nbsp; / &nbsp; ENTJ</small><h2>Outside the models</h2>
+<div class="row"><div><h3>How I learn</h3><p>I’m an independent learner. I like to set a goal, build something small, then look back at what surprised me and what I’d change. Keeping that routine helps me follow through on ideas.</p>
+<p>My next experiment is a personal vibe coding project. I’m still shaping the idea and deciding what to build first.</p><a href="#contact">Talk to me about a project ↓</a></div>
+<div><h3>Off the clock</h3><p class="interests">Skiing, working out, dancing and painting.</p><p>I also love getting lost in a good book or a film. I’m always happy to trade recommendations.</p><a href="mailto:ljianing@wustl.edu?subject=Book%20or%20film%20recommendation">Share a recommendation ↗</a></div></div></section>
+<footer id="contact"><small>06 &nbsp; / &nbsp; CONTACT</small><div><a href="mailto:ljianing@wustl.edu">ljianing@wustl.edu ↗</a></div><a class="phone" href="tel:+8615623726811"><small>CHINA</small>+86 156 2372 6811 ↗</a><div class="socials"><a href="https://www.linkedin.com/in/jianing-liu-091583426/zh" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a><a href="https://github.com/camellia127new-hub/camellia127new-hub.github.io">GitHub ↗</a><a href="resume.pdf" download>Download résumé ↓</a><a href="https://www.instagram.com/ning_jenie/" target="_blank" rel="noopener noreferrer">Instagram @ning_jenie ↗</a><button id="wechat" type="button">WeChat · <span>JNCamella0217</span> · <b aria-live="polite">Copy</b></button></div><a href="#top" id="back">Back to top ↑</a></footer>
 <script src="data.js"></script><script>
 const $=s=>document.querySelector(s),c=$('canvas'),ctx=c.getContext('2d')
 function surface(offset=0){
@@ -202,9 +229,20 @@ function show(k,cost='model'){
  if(m){$('select').value=cost;$('select').onchange=e=>{show(k,e.target.value);$('select').focus()}}
 }
 Object.entries(studies).forEach(([k,d],i)=>{
- let b=document.createElement('button');b.id=k;b.innerHTML='<small>0'+(i+1)+'</small>'+d.title;b.onclick=()=>{show(k);if(innerWidth<=800)$('article').scrollIntoView({block:'nearest'})};$('aside').append(b)
+ let b=document.createElement('button');b.id=k;b.innerHTML='<small>0'+(i+1)+'</small>'+d.title;b.onclick=()=>{history.replaceState(null,'','#demo-'+k);show(k);if(innerWidth<=800)$('article').scrollIntoView({block:'start'})};$('aside').append(b)
 })
-show('signal')
+function openDemo(){
+ const id=location.hash.slice(6)
+ if(!location.hash.startsWith('#demo-')||!Object.hasOwn(studies,id))return false
+ show(id)
+ requestAnimationFrame(()=>$(innerWidth<=800?'article':'#lab').scrollIntoView({block:'start'}))
+ return true
+}
+if(!openDemo())show('signal')
+addEventListener('hashchange',openDemo)
+document.querySelectorAll('.focus-grid a[href^="#demo-"]').forEach(link=>{
+ link.onclick=e=>{if(link.hash===location.hash){e.preventDefault();openDemo()}}
+})
 $('#wechat').onclick=async()=>{
  const id=$('#wechat span'),label=$('#wechat b')
  try{await navigator.clipboard.writeText(id.textContent);label.textContent='Copied'}
