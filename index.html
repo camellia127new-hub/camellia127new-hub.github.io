@@ -1,0 +1,51 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Jianing Liu — Quantitative Finance | WashU Olin</title>
+<style>
+*{box-sizing:border-box}body{margin:auto;width:min(1160px,90%);background:#f7f8fc;color:#101e37;font:16px/1.55 Arial,sans-serif}nav,header,.row,footer{display:flex;align-items:center;gap:28px}nav{height:82px;border-bottom:1px solid #cad2df;font-size:14px}a{text-decoration:none;color:inherit}a:hover,button:hover{color:#315dec}nav b{margin-right:auto;font:bold 28px Georgia;letter-spacing:-2px}header{min-height:570px;padding:72px 0;position:relative}header div{width:54%}canvas{position:absolute;right:-3%;width:52%;z-index:-1}small,.tag{font:12px/1.6 Menlo,monospace;letter-spacing:1px;color:#2450cc}h1,h2{font:normal clamp(64px,8vw,112px)/1 Georgia;letter-spacing:-.065em;margin:22px 0}i{color:#315dec}h2{font-size:clamp(39px,5vw,67px);margin:10px 0 38px}p{color:#495970;max-width:55ch}header p{font-size:19px;max-width:43ch;margin:24px 0 36px}.cta,article a{background:#244fd7;color:white;padding:14px 21px;display:inline-block;border-radius:6px;margin-right:18px}.cta:hover,article a:hover{background:#143695;color:white}section,footer{border-top:1px solid #cad2df;padding:56px 0}.row{align-items:stretch}aside{flex:4}article{flex:5;background:#101f3d;padding:32px;color:white;border-radius:15px}article p{color:#ccd7eb}article small{color:#99baff}button{cursor:pointer;border:none;background:none;color:inherit;text-align:left;width:100%;font:500 18px/1.4 Arial;padding:21px 8px;border-bottom:1px solid #ccd4e1}button[aria-pressed=true]{color:#204cd9;background:#e7edff}button small{margin-right:16px}h3{font-size:24px;line-height:1.25;letter-spacing:-.03em;margin:15px 0}svg{display:block;width:100%;margin:16px 0;background:linear-gradient(#ffffff12 1px,transparent 1px) 0 0/100% 25%}article a{font-size:14px;padding:9px 14px}select{padding:5px;border-radius:4px}#jobs div{display:grid;grid-template-columns:42% auto;align-items:center;border-top:1px solid #ccd4e1;padding:14px 0}footer{justify-content:space-between;flex-wrap:wrap}footer a:first-child{font:clamp(22px,4vw,48px) Georgia}
+@media(max-width:800px){nav{gap:13px;font-size:13px}.row,header,#jobs div{display:block}header div{width:100%}header{padding:55px 0 0}canvas{position:relative;width:100%;right:0}article{margin-top:18px;padding:22px}button{padding:13px 5px;font-size:16px}header p{font-size:17px}section{padding:36px 0}}
+</style>
+<nav><b>JL<i>.</i></b><a href="#lab">Projects</a><a href="#jobs">Experience</a><a href="resume.pdf">Résumé ↗</a></nav>
+<header><div><small>● OPEN TO SUMMER 2027 INTERNSHIPS</small><h1>Jianing <i>Liu</i></h1>
+<strong>Quantitative Finance &nbsp; / &nbsp; WashU Olin</strong>
+<p>I study how financial models behave when markets change. My work spans corporate credit, systematic investing and AI tools for equity research.</p>
+<a class="cta" href="#lab">Explore projects ↓</a><a href="mailto:ljianing@wustl.edu">Get in touch ↗</a></div><canvas width="1200" height="920" aria-label="Illustrative wireframe surface"></canvas></header>
+<section id="lab"><small>01 &nbsp; / &nbsp; PYTHON + NUMPY</small><h2>Quantitative research</h2>
+<div class="row"><aside></aside><article aria-live="polite"></article></div></section>
+<section id="jobs"><small>02 &nbsp; / &nbsp; INDUSTRY</small><h2>Experience</h2>
+<div><h3>MeetingData<br><small>CO-FOUNDER & TECHNICAL DIRECTOR · 2022–26</small></h3><p>I led development of an AI research platform that made pharmaceutical news, company filings and analyst reports searchable with LangChain and LangGraph.</p></div>
+<div><h3>Shanghai Pudong Development Bank<br><small>CORPORATE BANKING · 2025</small></h3><p>I reviewed financial statements and Z-scores for more than 15 borrowers and flagged three cases for closer credit review.</p></div>
+<div><h3>Bitrue Singapore<br><small>TECHNOLOGY INTERN · 2024</small></h3><p>I built Python monitoring tools for staking portfolios and worked on contracts that supported $34 million in peak total value locked.</p></div>
+<div><h3>Changxin Investment Management<br><small>INDUSTRY RESEARCH INTERN</small></h3><p>I automated the extraction of over 300 A-share announcements and studied margins and price volatility in semiconductors and new energy.</p></div></section>
+<section><small>03 &nbsp; / &nbsp; EDUCATION</small><h2>From economics to finance</h2><div class="row"><div><h3>Washington University in St. Louis</h3><p>Olin Business School · M.S. in Finance, Quantitative Finance<br>Expected December 2027</p></div><div><h3>China University of Geosciences (Wuhan)</h3><p>B.A. in Economics · 2026 · GPA 3.97/4.00<br>My research used 3,256 observations across 465 companies to study digital transformation and productivity.</p></div></div></section>
+<footer><a href="mailto:ljianing@wustl.edu">ljianing@wustl.edu ↗</a><a href="https://github.com/camellia127new-hub/camellia127new-hub.github.io">GitHub ↗</a><a href="resume.pdf" download>Download résumé ↓</a></footer>
+<script src="data.js"></script><script>
+const $=s=>document.querySelector(s),c=$('canvas'),ctx=c.getContext('2d')
+function surface(offset=0){
+ ctx.clearRect(0,0,1200,920)
+ for(let j=0;j<=90;j++){
+ ctx.beginPath()
+ for(let i=0;i<=180;i++){
+ let x=i/90-1,y=j/45-1,z=310*Math.exp(-3*(x*x+y*y))*Math.sin(4*x+2*y+offset)+95*Math.cos(4*y-2*x+offset)
+ ctx.lineTo(590+410*x+158*y,470+185*y-96*x-z)
+ }
+ ctx.strokeStyle='hsl('+(225-j/4)+' 82% '+(48+j*.22)+'%)';ctx.lineWidth=1.9;ctx.stroke()
+ }}
+surface()
+if(!matchMedia('(prefers-reduced-motion: reduce)').matches)$('header').onpointermove=e=>surface(e.clientX/innerWidth-0.5)
+const pct=x=>(100*x).toFixed(2)+'%'
+function chart(a,b){
+ let min=Math.min(...a,...b),max=Math.max(...a,...b)
+ return '<svg viewBox="0 0 500 125" role="img" aria-label="Simulated time series">'+[a,b].map((arr,j)=>'<polyline fill="none" stroke="'+(j?'#f5bf78':'#79dcff')+'" stroke-width="2" points="'+arr.map((v,i)=>[500*i/(arr.length-1),120-115*(v-min)/(max-min)]).join(' ')+'"/>').join('')+'</svg>'
+}
+function show(k,cost='model'){
+ let d=studies[k],m=d[cost],panel=$('article')
+ document.querySelectorAll('button').forEach(b=>b.setAttribute('aria-pressed',b.id===k))
+ let out=m?`Trading cost <select aria-label="Model trading cost"><option value="model">3 bps</option><option value="expensive">10 bps</option></select>${chart(m.path,d.equal.path)}<span style="color:#79dcff">Model ${pct(m.total_return)}</span> · <span style="color:#f5bf78">Equal weight (3 bps) ${pct(d.equal.total_return)}</span><p>756 sessions · Total return<br>Max drawdown ${pct(m.drawdown)} · Turnover ${m.turnover.toFixed(1)}×</p>`:k==='risk'?`${chart(...[0,1].map(i=>d.risk_path.map(v=>v[i])))}<span style="color:#79dcff">VaR ${pct(d.VaR)}</span> · <span style="color:#f5bf78">CVaR ${pct(d.CVaR)}</span><p>${d.breaches} breaches in 756 sessions</p>`:`<h3>Atlas revenue growth · ${pct(d.growth)}</h3>${d.sources.map(id=>'<p>['+id+'] '+d.evidence[id]+'</p>').join('')}`
+ panel.innerHTML=`<small>SIMULATED DATA &nbsp; / &nbsp; RESEARCH DEMO</small><h3>${d.title}</h3><p>${d.note}</p>${out}<a href="https://github.com/camellia127new-hub/camellia127new-hub.github.io/tree/main/projects/${k}">View source ↗</a>`
+ if(m){$('select').value=cost;$('select').onchange=e=>{show(k,e.target.value);$('select').focus()}}
+}
+Object.entries(studies).forEach(([k,d],i)=>{
+ let b=document.createElement('button');b.id=k;b.innerHTML='<small>0'+(i+1)+'</small>'+d.title;b.onclick=()=>{show(k);if(innerWidth<=800)$('article').scrollIntoView({block:'nearest'})};$('aside').append(b)
+})
+show('signal')
+</script></html>

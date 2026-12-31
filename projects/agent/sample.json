@@ -1,0 +1,12 @@
+{
+  "evidence": {
+    "A-Q1": "Atlas Q1 revenue $100m. Operating margin 12%.",
+    "A-Q2": "Atlas Q2 revenue $118m. Operating margin 10%. Higher freight costs.",
+    "B-Q2": "Birch Q2 revenue $90m. Currency risk increased."
+  },
+  "growth": 0.17999999999999994,
+  "sources": [
+    "A-Q1",
+    "A-Q2"
+  ]
+}
