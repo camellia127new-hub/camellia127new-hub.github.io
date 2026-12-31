@@ -22,12 +22,26 @@
 #papers,#honors{scroll-margin-top:16px}
 @media(max-width:900px){.library{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:680px){.library,.awards{grid-template-columns:1fr;gap:15px}nav{flex-wrap:wrap;height:auto;padding:16px 0;gap:12px}nav b{font-size:22px}nav a{font-size:12px}.paper img{max-width:270px}.paper:last-child img{max-width:350px}.awards h3{margin:6px 0}.awards p{margin:5px 0}#honors img{border-radius:6px}}
+
+.portrait{position:absolute;right:10%;width:26%;aspect-ratio:4/5;overflow:hidden;border-radius:48% 48% 12px 12px;background:white;box-shadow:0 16px 44px #122a511a;border:5px solid white}
+.portrait img{width:134%;max-width:none;display:block;position:absolute;left:-17%;top:-37%}
+header canvas{opacity:.68}
+.connect{width:100%;display:flex;align-items:center;gap:18px;flex-wrap:wrap}
+.connect a:not(.cta){font-weight:600;font-size:15px}
+.connect .cta{margin:0}
+footer{display:block}
+.socials{display:flex;gap:16px 30px;flex-wrap:wrap;align-items:center;margin-top:26px}
+.socials a:first-child{font:inherit}
+#wechat{background:#e7edff;padding:9px 14px;color:#173e9c;width:auto;font-size:15px;border-radius:6px;border:0}
+#wechat:hover{background:#dbe5ff}
+#wechat span{user-select:all}
+@media(max-width:800px){header{display:flex;flex-direction:column;align-items:start;gap:22px;padding:34px 0 52px}.portrait{order:-1;position:relative;right:auto;width:146px;border-width:3px}header canvas{position:absolute;width:245px;left:0;top:36px;opacity:.4}.connect{gap:12px}.connect .cta{padding:12px}.connect a:not(.cta){font-size:14px}}
 </style>
 <nav><b>JL<i>.</i></b><a href="#lab">Projects</a><a href="#jobs">Experience</a><a href="#papers">Papers</a><a href="#honors">Honors</a><a href="resume.pdf">Résumé ↗</a></nav>
-<header><div><small>● OPEN TO SUMMER 2027 INTERNSHIPS</small><h1>Jianing <i>Liu</i></h1>
+<header><div class="portrait"><img src="portrait.jpg" alt="Jianing Liu" fetchpriority="high"></div><div><small>● OPEN TO SUMMER 2027 INTERNSHIPS</small><h1>Jianing <i>Liu</i></h1>
 <strong>Quantitative Finance &nbsp; / &nbsp; WashU Olin</strong>
 <p>I study how financial models behave when markets change. My work spans corporate credit, systematic investing and AI tools for equity research.</p>
-<a class="cta" href="#lab">Explore projects ↓</a><a href="mailto:ljianing@wustl.edu">Get in touch ↗</a></div><canvas width="1200" height="920" aria-label="Illustrative wireframe surface"></canvas></header>
+<div class="connect"><a class="cta" href="#lab">Explore projects ↓</a><a href="https://www.linkedin.com/in/jianing-liu-091583426/zh" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a><a href="#contact">Contact ↓</a></div></div><canvas width="1200" height="920" aria-label="Illustrative wireframe surface"></canvas></header>
 <section id="lab"><small>01 &nbsp; / &nbsp; PYTHON + NUMPY</small><h2>Quantitative research</h2>
 <div class="row"><aside></aside><article aria-live="polite"></article></div></section>
 <section id="jobs"><small>02 &nbsp; / &nbsp; INDUSTRY</small><h2>Experience</h2>
@@ -70,7 +84,7 @@
 <div><small>02 / MATHEMATICAL MODELING</small><h3>Huashu Cup First Prize</h3><p>Honorable Mention in the Mathematical Contest in Modeling (MCM)</p></div>
 <div><small>03 / TEAM COMPETITIONS</small><h3>Hubei Silver Award</h3><p>China International College Students’ Innovation Competition · Smart safety helmet</p><p>Hubei Third Prize in collegiate statistical modeling</p></div></div>
 <small>Certificate details are intentionally blurred for privacy.</small></section>
-<footer><a href="mailto:ljianing@wustl.edu">ljianing@wustl.edu ↗</a><a href="https://github.com/camellia127new-hub/camellia127new-hub.github.io">GitHub ↗</a><a href="resume.pdf" download>Download résumé ↓</a></footer>
+<footer id="contact"><small>06 &nbsp; / &nbsp; CONTACT</small><div><a href="mailto:ljianing@wustl.edu">ljianing@wustl.edu ↗</a></div><div class="socials"><a href="https://www.linkedin.com/in/jianing-liu-091583426/zh" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a><a href="https://github.com/camellia127new-hub/camellia127new-hub.github.io">GitHub ↗</a><a href="resume.pdf" download>Download résumé ↓</a><a href="https://www.instagram.com/ning_jenie/" target="_blank" rel="noopener noreferrer">Instagram @ning_jenie ↗</a><button id="wechat" type="button">WeChat · <span>JNCamella0217</span> · <b aria-live="polite">Copy</b></button></div></footer>
 <script src="data.js"></script><script>
 const $=s=>document.querySelector(s),c=$('canvas'),ctx=c.getContext('2d')
 function surface(offset=0){
@@ -92,7 +106,7 @@ function chart(a,b){
 }
 function show(k,cost='model'){
  let d=studies[k],m=d[cost],panel=$('article')
- document.querySelectorAll('button').forEach(b=>b.setAttribute('aria-pressed',b.id===k))
+ document.querySelectorAll('aside button').forEach(b=>b.setAttribute('aria-pressed',b.id===k))
  let out=m?`Trading cost <select aria-label="Model trading cost"><option value="model">3 bps</option><option value="expensive">10 bps</option></select>${chart(m.path,d.equal.path)}<span style="color:#79dcff">Model ${pct(m.total_return)}</span> · <span style="color:#f5bf78">Equal weight (3 bps) ${pct(d.equal.total_return)}</span><p>756 sessions · Total return<br>Max drawdown ${pct(m.drawdown)} · Turnover ${m.turnover.toFixed(1)}×</p>`:k==='risk'?`${chart(...[0,1].map(i=>d.risk_path.map(v=>v[i])))}<span style="color:#79dcff">VaR ${pct(d.VaR)}</span> · <span style="color:#f5bf78">CVaR ${pct(d.CVaR)}</span><p>${d.breaches} breaches in 756 sessions</p>`:`<h3>Atlas revenue growth · ${pct(d.growth)}</h3>${d.sources.map(id=>'<p>['+id+'] '+d.evidence[id]+'</p>').join('')}`
  panel.innerHTML=`<small>SIMULATED DATA &nbsp; / &nbsp; RESEARCH DEMO</small><h3>${d.title}</h3><p>${d.note}</p>${out}<a href="https://github.com/camellia127new-hub/camellia127new-hub.github.io/tree/main/projects/${k}">View source ↗</a>`
  if(m){$('select').value=cost;$('select').onchange=e=>{show(k,e.target.value);$('select').focus()}}
@@ -101,4 +115,10 @@ Object.entries(studies).forEach(([k,d],i)=>{
  let b=document.createElement('button');b.id=k;b.innerHTML='<small>0'+(i+1)+'</small>'+d.title;b.onclick=()=>{show(k);if(innerWidth<=800)$('article').scrollIntoView({block:'nearest'})};$('aside').append(b)
 })
 show('signal')
+$('#wechat').onclick=async()=>{
+ const id=$('#wechat span'),label=$('#wechat b')
+ try{await navigator.clipboard.writeText(id.textContent);label.textContent='Copied'}
+ catch{const r=document.createRange();r.selectNodeContents(id);const sel=window.getSelection();sel.removeAllRanges();sel.addRange(r);label.textContent='Select & copy'}
+ setTimeout(()=>label.textContent='Copy',2500)
+}
 </script></html>
