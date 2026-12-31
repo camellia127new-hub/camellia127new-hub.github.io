@@ -36,12 +36,36 @@ footer{display:block}
 #wechat:hover{background:#dbe5ff}
 #wechat span{user-select:all}
 @media(max-width:800px){header{display:flex;flex-direction:column;align-items:start;gap:22px;padding:34px 0 52px}.portrait{order:-1;position:relative;right:auto;width:146px;border-width:3px}header canvas{position:absolute;width:245px;left:0;top:36px;opacity:.4}.connect{gap:12px}.connect .cta{padding:12px}.connect a:not(.cta){font-size:14px}}
+
+#progress{position:fixed;top:0;left:0;z-index:20;width:100%;height:3px;background:linear-gradient(90deg,#244fd7,#29c7d7);transform:scaleX(0);transform-origin:left;pointer-events:none}
+.signature{display:flex;align-items:center;gap:10px;margin-top:24px;color:#475975;font:12px Menlo,monospace}
+.signature b{font-weight:500;letter-spacing:1.5px;color:#254ec0;background:#e5edff;border-radius:5px;padding:6px 9px}
+#motion{position:absolute;right:0;bottom:22px;width:auto;padding:7px 12px;font:12px Menlo,monospace;border:1px solid #cbd6ea;border-radius:20px;background:#f7f8fc;color:#294577}
+#motion[hidden]{display:none}
+#contact .phone{display:inline-block;font:16px Arial;margin-top:12px}
+#contact .phone small{margin-right:12px}
+article svg{cursor:crosshair;touch-action:pan-y;overflow:visible}
+.trace{display:block;font:12px/1.6 Menlo,monospace;color:#d3e0ff;margin:0 0 14px;min-height:20px}
+article svg:focus-visible{outline:2px solid #79dcff;outline-offset:5px}
+@media(prefers-reduced-motion:no-preference){
+html{scroll-behavior:smooth}
+header h1,.portrait{animation:enter .72s ease-out both}
+.appear{animation:enter .55s ease-out both}
+article polyline{stroke-dasharray:1;animation:draw 1s ease-out both}
+.cta,aside button{transition:transform .22s,background .22s}
+.cta:hover{transform:translateY(-3px)}
+aside button:hover{transform:translateX(4px)}
+}
+@keyframes enter{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:none}}
+@keyframes draw{from{stroke-dashoffset:1}to{stroke-dashoffset:0}}
+@media(max-width:800px){#motion{top:32px;bottom:auto;right:0;font-size:11px}.signature{margin-top:16px}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
 </style>
-<nav><b>JL<i>.</i></b><a href="#lab">Projects</a><a href="#jobs">Experience</a><a href="#papers">Papers</a><a href="#honors">Honors</a><a href="resume.pdf">Résumé ↗</a></nav>
+<div id="progress" aria-hidden="true"></div><nav><b>JL<i>.</i></b><a href="#lab">Projects</a><a href="#jobs">Experience</a><a href="#papers">Papers</a><a href="#honors">Honors</a><a href="resume.pdf">Résumé ↗</a></nav>
 <header><div class="portrait"><img src="portrait.jpg" alt="Jianing Liu" fetchpriority="high"></div><div><small>● OPEN TO SUMMER 2027 INTERNSHIPS</small><h1>Jianing <i>Liu</i></h1>
 <strong>Quantitative Finance &nbsp; / &nbsp; WashU Olin</strong>
 <p>I study how financial models behave when markets change. My work spans corporate credit, systematic investing and AI tools for equity research.</p>
-<div class="connect"><a class="cta" href="#lab">Explore projects ↓</a><a href="https://www.linkedin.com/in/jianing-liu-091583426/zh" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a><a href="#contact">Contact ↓</a></div></div><canvas width="1200" height="920" aria-label="Illustrative wireframe surface"></canvas></header>
+<div class="connect"><a class="cta" href="#lab">Explore projects ↓</a><a href="https://www.linkedin.com/in/jianing-liu-091583426/zh" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a><a href="#contact">Contact ↓</a></div><span class="signature"><b title="Personality type">ENTJ</b> St. Louis, Missouri</span></div><canvas width="1200" height="920" aria-label="Illustrative wireframe surface"></canvas><button id="motion" hidden>Ⅱ Pause</button></header>
 <section id="lab"><small>01 &nbsp; / &nbsp; PYTHON + NUMPY</small><h2>Quantitative research</h2>
 <div class="row"><aside></aside><article aria-live="polite"></article></div></section>
 <section id="jobs"><small>02 &nbsp; / &nbsp; INDUSTRY</small><h2>Experience</h2>
@@ -84,7 +108,7 @@ footer{display:block}
 <div><small>02 / MATHEMATICAL MODELING</small><h3>Huashu Cup First Prize</h3><p>Honorable Mention in the Mathematical Contest in Modeling (MCM)</p></div>
 <div><small>03 / TEAM COMPETITIONS</small><h3>Hubei Silver Award</h3><p>China International College Students’ Innovation Competition · Smart safety helmet</p><p>Hubei Third Prize in collegiate statistical modeling</p></div></div>
 <small>Certificate details are intentionally blurred for privacy.</small></section>
-<footer id="contact"><small>06 &nbsp; / &nbsp; CONTACT</small><div><a href="mailto:ljianing@wustl.edu">ljianing@wustl.edu ↗</a></div><div class="socials"><a href="https://www.linkedin.com/in/jianing-liu-091583426/zh" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a><a href="https://github.com/camellia127new-hub/camellia127new-hub.github.io">GitHub ↗</a><a href="resume.pdf" download>Download résumé ↓</a><a href="https://www.instagram.com/ning_jenie/" target="_blank" rel="noopener noreferrer">Instagram @ning_jenie ↗</a><button id="wechat" type="button">WeChat · <span>JNCamella0217</span> · <b aria-live="polite">Copy</b></button></div></footer>
+<footer id="contact"><small>06 &nbsp; / &nbsp; CONTACT</small><div><a href="mailto:ljianing@wustl.edu">ljianing@wustl.edu ↗</a></div><a class="phone" href="tel:+8615623726811"><small>CHINA</small>+86 156 2372 6811 ↗</a><div class="socials"><a href="https://www.linkedin.com/in/jianing-liu-091583426/zh" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a><a href="https://github.com/camellia127new-hub/camellia127new-hub.github.io">GitHub ↗</a><a href="resume.pdf" download>Download résumé ↓</a><a href="https://www.instagram.com/ning_jenie/" target="_blank" rel="noopener noreferrer">Instagram @ning_jenie ↗</a><button id="wechat" type="button">WeChat · <span>JNCamella0217</span> · <b aria-live="polite">Copy</b></button></div></footer>
 <script src="data.js"></script><script>
 const $=s=>document.querySelector(s),c=$('canvas'),ctx=c.getContext('2d')
 function surface(offset=0){
@@ -97,18 +121,84 @@ function surface(offset=0){
  }
  ctx.strokeStyle='hsl('+(225-j/4)+' 82% '+(48+j*.22)+'%)';ctx.lineWidth=1.9;ctx.stroke()
  }}
+const motion=$('#motion'), reduce=matchMedia('(prefers-reduced-motion: reduce)')
+let visible=false,paused=false,frame=0,last=0,phase=0,target=0,shift=0
+function tick(now){
+ if(now-last>=40){
+  phase+=Math.min(75,now-last)*.00045
+  shift+=(target-shift)*.12
+  surface(phase+shift)
+  last=now
+ }
+ frame=requestAnimationFrame(tick)
+}
+function sync(){
+ cancelAnimationFrame(frame)
+ motion.hidden=reduce.matches
+ motion.textContent=paused?'▷ Play':'Ⅱ Pause'
+ motion.setAttribute('aria-label',paused?'Play background animation':'Pause background animation')
+ if(reduce.matches)surface(0)
+ else if(visible&&!paused&&!document.hidden)frame=requestAnimationFrame(tick)
+}
 surface()
-if(!matchMedia('(prefers-reduced-motion: reduce)').matches)$('header').onpointermove=e=>surface(e.clientX/innerWidth-0.5)
+new IntersectionObserver(([entry])=>{visible=entry.isIntersecting;sync()}).observe($('header'))
+motion.onclick=()=>{paused=!paused;sync()}
+reduce.addEventListener('change',sync)
+document.addEventListener('visibilitychange',sync)
+$('header').onpointermove=e=>{target=(e.clientX/innerWidth-.5)*1.8}
+$('header').onpointerleave=()=>{target=0}
+const reveal=new IntersectionObserver(entries=>entries.forEach(entry=>{
+ if(entry.isIntersecting){entry.target.classList.add('appear');reveal.unobserve(entry.target)}
+}))
+document.querySelectorAll('section h2,.paper,.awards>div').forEach(el=>reveal.observe(el))
+function progress(){
+ const span=document.documentElement.scrollHeight-innerHeight
+ $('#progress').style.transform='scaleX('+Math.max(0,Math.min(1,scrollY/Math.max(1,span)))+')'
+}
+addEventListener('scroll',progress,{passive:true});addEventListener('resize',progress);progress()
 const pct=x=>(100*x).toFixed(2)+'%'
 function chart(a,b){
  let min=Math.min(...a,...b),max=Math.max(...a,...b)
- return '<svg viewBox="0 0 500 125" role="img" aria-label="Simulated time series">'+[a,b].map((arr,j)=>'<polyline fill="none" stroke="'+(j?'#f5bf78':'#79dcff')+'" stroke-width="2" points="'+arr.map((v,i)=>[500*i/(arr.length-1),120-115*(v-min)/(max-min)]).join(' ')+'"/>').join('')+'</svg>'
+ return '<svg viewBox="0 0 500 125" role="img" aria-label="Simulated time series">'+[a,b].map((arr,j)=>'<polyline pathLength="1" fill="none" stroke="'+(j?'#f5bf78':'#79dcff')+'" stroke-width="2" points="'+arr.map((v,i)=>[500*i/(arr.length-1),120-115*(v-min)/(max-min)]).join(' ')+'"/>').join('')+'</svg>'
+}
+
+function inspectChart(d,m){
+ const svg=$('article svg'),risk=!m
+ if(!svg)return
+ const paths=m?[m.path,d.equal.path]:[0,1].map(j=>d.risk_path.map(row=>row[j]))
+ const end=paths[0].length-1
+ const caption=document.createElement('output')
+ caption.className='trace'
+ caption.setAttribute('aria-live','off')
+ svg.after(caption)
+ svg.setAttribute('tabindex','0')
+ svg.setAttribute('role','slider')
+ svg.setAttribute('aria-label','Inspect simulated results every five sessions. Use left and right arrows.')
+ svg.setAttribute('aria-valuemin','0');svg.setAttribute('aria-valuemax',end)
+ svg.insertAdjacentHTML('beforeend','<g pointer-events="none"><line y1="0" y2="125" stroke="#ffffff80" stroke-dasharray="3 3"/><circle r="4" fill="#79dcff"/><circle r="4" fill="#f5bf78"/></g>')
+ let index=end
+ function select(n){
+  index=Math.max(0,Math.min(end,n))
+  const x=500*index/end
+  svg.querySelector('g').setAttribute('transform','translate('+x+' 0)')
+  svg.querySelectorAll('circle').forEach((dot,i)=>dot.setAttribute('cy',svg.querySelectorAll('polyline')[i].points.getItem(index).y))
+  const [a,b]=paths.map(arr=>pct(arr[index]-(risk?0:1)))
+  caption.textContent='Day '+(5*index+(risk?1:0))+' · '+(risk?'VaR '+a+' / CVaR '+b:'Model '+a+' / Equal '+b)
+  svg.setAttribute('aria-valuenow',index);svg.setAttribute('aria-valuetext',caption.textContent)
+ }
+ svg.onpointerdown=svg.onpointermove=e=>{const box=svg.getBoundingClientRect();select(Math.round(end*(e.clientX-box.left)/box.width))}
+ svg.onkeydown=e=>{
+  const keys={ArrowLeft:index-1,ArrowRight:index+1,Home:0,End:end}
+  if(Object.hasOwn(keys,e.key)){e.preventDefault();select(keys[e.key])}
+ }
+ select(0)
 }
 function show(k,cost='model'){
  let d=studies[k],m=d[cost],panel=$('article')
  document.querySelectorAll('aside button').forEach(b=>b.setAttribute('aria-pressed',b.id===k))
  let out=m?`Trading cost <select aria-label="Model trading cost"><option value="model">3 bps</option><option value="expensive">10 bps</option></select>${chart(m.path,d.equal.path)}<span style="color:#79dcff">Model ${pct(m.total_return)}</span> · <span style="color:#f5bf78">Equal weight (3 bps) ${pct(d.equal.total_return)}</span><p>756 sessions · Total return<br>Max drawdown ${pct(m.drawdown)} · Turnover ${m.turnover.toFixed(1)}×</p>`:k==='risk'?`${chart(...[0,1].map(i=>d.risk_path.map(v=>v[i])))}<span style="color:#79dcff">VaR ${pct(d.VaR)}</span> · <span style="color:#f5bf78">CVaR ${pct(d.CVaR)}</span><p>${d.breaches} breaches in 756 sessions</p>`:`<h3>Atlas revenue growth · ${pct(d.growth)}</h3>${d.sources.map(id=>'<p>['+id+'] '+d.evidence[id]+'</p>').join('')}`
  panel.innerHTML=`<small>SIMULATED DATA &nbsp; / &nbsp; RESEARCH DEMO</small><h3>${d.title}</h3><p>${d.note}</p>${out}<a href="https://github.com/camellia127new-hub/camellia127new-hub.github.io/tree/main/projects/${k}">View source ↗</a>`
+ inspectChart(d,m)
  if(m){$('select').value=cost;$('select').onchange=e=>{show(k,e.target.value);$('select').focus()}}
 }
 Object.entries(studies).forEach(([k,d],i)=>{
