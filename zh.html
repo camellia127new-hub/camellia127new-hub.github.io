@@ -1,0 +1,270 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>刘珈宁 · Jianing Liu</title>
+<meta name="description" content="刘珈宁的个人主页。圣路易斯华盛顿大学奥林商学院量化金融硕士在读，关注量化投资、风险管理与 AI 研究工具。">
+<link rel="alternate" hreflang="en" href="index.html">
+<style>
+:root{--wine:#8c2339;--ink:#241d1f;--paper:#faf7f1;--line:#d7cdc5;--serif:'Songti SC','Noto Serif SC','STSong',serif}
+*{box-sizing:border-box}
+body{margin:auto;width:min(1180px,89%);background:var(--paper);color:var(--ink);font:16px/1.85 'PingFang SC','Microsoft Yahei',sans-serif}
+a,button{color:inherit;text-decoration:none;transition:color .22s,background .22s}
+button{cursor:pointer;font:inherit;padding:0;border:none;background:none}
+a:hover,button:hover{color:var(--wine)}
+nav,.links,.signature,.line,.bar{display:flex;align-items:center;gap:26px;flex-wrap:wrap}
+nav{min-height:88px;font-size:14px;border-bottom:1px solid var(--line)}
+.logo{font:italic bold 36px Georgia;letter-spacing:-4px;margin-right:auto}
+.lang,.primary{display:inline-block;border:1px solid var(--ink);border-radius:40px;padding:6px 18px}
+.primary{background:var(--wine);color:white;padding:11px 25px;border-color:var(--wine)}
+.primary:hover,.lang:hover{background:var(--ink);color:white}
+#progress{position:fixed;inset:0 0 auto;height:3px;transform-origin:left;background:var(--wine);z-index:10}
+header{position:relative;min-height:clamp(550px,48vw,660px);display:flex;align-items:center;isolation:isolate}
+.intro{width:52%;padding:56px 0;z-index:1}
+small,.label,time,.trace{font:12px/1.6 Menlo,monospace;letter-spacing:.06em;color:var(--wine)}
+.label{display:flex;align-items:center;gap:11px}
+.label:before{content:'';width:28px;height:1px;background:currentColor}
+h1,h2,h3,p,figure{margin:0}
+h1{font:600 clamp(76px,8.7vw,120px)/1.2 var(--serif);margin:22px 0 28px;letter-spacing:.05em}
+h1 i{display:block;font:italic .52em/1.1 Georgia,serif;color:var(--wine);letter-spacing:-.048em;padding-left:3px}
+p{color:#595053;max-width:44em}
+.intro p{margin:12px 0 28px;max-width:29em}
+.intro strong{font-weight:550;font-size:18px}
+.art{position:absolute;right:-4%;width:55%;aspect-ratio:1.08;display:grid;place-items:center;isolation:isolate;pointer-events:none}
+.art:before{content:'';position:absolute;width:80%;aspect-ratio:1;border-radius:50%;background:radial-gradient(ellipse at 53% 38%,#fffaf2 14%,#f4e2d9 53%,#e9c3c160 73%,transparent 74%);border:1px solid #9a506a26}
+.art img{position:absolute;width:79%;top:3%;height:91%;object-fit:cover;object-position:center 80%;mix-blend-mode:multiply;mask-image:radial-gradient(ellipse 51% 54% at 50% 46%,black 57%,#000d 73%,transparent 100%)}
+canvas{position:absolute;width:100%;opacity:.55;mask-image:radial-gradient(ellipse 40% 75%,transparent 52%,black 99%)}
+#motion{position:absolute;right:0;bottom:15px;font-size:12px;color:#66565c}
+.signature{justify-content:space-between;border-top:1px solid var(--line);padding:17px 0;gap:10px;color:var(--wine);font:12px/1.5 Menlo,monospace;letter-spacing:.1em}
+section,footer{border-top:1px solid var(--line);padding:72px 0}
+h2{font:600 clamp(36px,4.1vw,56px)/1.3 var(--serif);margin:12px 0 36px}
+h3{font:600 23px/1.5 var(--serif);margin:8px 0}
+.focus-grid,.library,.awards,.split{display:grid;gap:22px;grid-template-columns:repeat(3,minmax(0,1fr))}
+.focus-grid{grid-template-columns:repeat(4,minmax(0,1fr))}
+.focus-grid a{border-top:1px solid var(--wine);padding:18px 4px;display:flex;flex-direction:column}
+.focus-grid p,.library p,.awards p{font-size:15px}
+.focus-grid b,.paper b{font-size:14px;color:var(--wine);margin-top:auto;padding-top:20px}
+.focus-grid a:hover b,.paper:hover b{ text-decoration:underline;text-underline-offset:5px }
+.lab{display:grid;grid-template-columns:34% minmax(0,1fr);gap:5%}
+aside button{width:100%;display:flex;align-items:center;gap:18px;text-align:left;font-size:18px;border-bottom:1px solid var(--line);padding:19px 10px}
+aside button:after{content:'↗';margin-left:auto}
+aside button[aria-pressed=true]{background:#f2e3de;color:var(--wine)}
+article{background:#2b1e25;color:#fff8f0;padding:clamp(22px,3.5vw,44px);border-radius:4px;scroll-margin-top:15px}
+article h3{font-size:28px}
+article p{color:#e1d5d6;margin:12px 0 20px}
+article a{display:inline-block;border-bottom:1px solid;color:#ffdec6}
+article a:hover{color:white}
+article small,.trace{color:#f4c8cb}
+select{background:#46323e;color:white;padding:6px 9px;border-radius:6px;border:1px solid #977784}
+svg{display:block;width:100%;overflow:visible;cursor:crosshair;margin:18px 0;background:linear-gradient(#fff1 1px,transparent 1px) 0 0/100% 25%}
+.trace{display:block;margin-bottom:10px}
+.job{display:grid;grid-template-columns:21% 33% 1fr;border-top:1px solid var(--line);padding:24px 0;gap:2%}
+.job h3{margin:0;font-size:21px}
+.job time{padding-top:6px}
+.split{grid-template-columns:1fr 1fr;gap:6%}
+.split p{margin:8px 0 15px}
+.split a{color:var(--wine)}
+.library{row-gap:38px}
+.paper{display:flex;flex-direction:column}
+.paper figure{overflow:hidden;background:#e9e5dd;display:grid;justify-items:center;height:218px;margin-bottom:18px;padding:24px 0}
+.paper img{width:68%;box-shadow:0 6px 22px #40271d26;transform:rotate(-5deg);transition:transform .4s}
+.paper:nth-child(even) img{transform:rotate(4deg)}
+.paper:last-child img{width:86%;align-self:center}
+.paper:last-child figure{background:#e1cdbb}
+.paper:hover img,.paper:focus-visible img{transform:translateY(-6px) rotate(0)}
+#honors img{width:100%;display:block;filter:sepia(.22);margin:20px 0}
+#contact .email{font:italic clamp(27px,5vw,68px) Georgia;color:var(--wine);letter-spacing:-.04em}
+#contact .links{margin:25px 0;font-size:15px;gap:14px 25px}
+#wechat span{user-select:all}
+#wechat b{font-weight:400;color:var(--wine)}
+.bar{justify-content:space-between;border-top:1px solid var(--line);padding-top:20px;font-size:13px}
+@media(max-width:960px){.focus-grid,.library{grid-template-columns:1fr 1fr}nav{gap:16px}.job{grid-template-columns:32% 1fr}.job p{grid-column:2}.intro strong{font-size:16px}.links{gap:16px}.lab{gap:3%}aside button{font-size:16px;gap:9px}}
+@media(max-width:800px){
+body{width:90%}nav{padding:16px 0;min-height:0;gap:10px 18px}nav .logo{font-size:29px}nav .lang{order:-1;margin-left:auto;padding:3px 13px}nav .logo{order:-2;margin:0}nav .links{width:100%;justify-content:space-between;gap:8px;font-size:13px}
+header{display:block;min-height:0}.intro{width:100%;padding:38px 0 28px}.art{right:-4%;width:55%;top:56px}
+h1{font-size:clamp(45px,10.6vw,76px);margin:clamp(42px,10vw,75px) 0 clamp(54px,15vw,106px)}h1 i{font-size:.6em;margin-top:5px}
+.intro p{margin:10px 0 20px;font-size:15px}.intro .links{font-size:14px}.primary{padding:9px 18px}#motion{top:29px;bottom:auto}
+.signature{font-size:10px;letter-spacing:0}.lab{display:block}aside{display:grid;grid-template-columns:1fr 1fr;gap:5px;margin-bottom:18px}aside button{font-size:14px;padding:12px 5px}aside button:after{display:none}
+section,footer{padding:46px 0}.job,.split,.awards{display:block}.job h3{margin-top:6px}.job p,.split>div+div,.awards>div+div{margin-top:16px}
+}
+@media(max-width:560px){.library,.focus-grid{grid-template-columns:1fr}.focus-grid a{padding:12px 0}.focus-grid b{padding-top:8px}.focus-grid{gap:10px}.signature span:nth-child(2){display:none}.paper figure{height:195px}.paper img{max-width:265px}article{font-size:14px}.trace{letter-spacing:0}.intro .label{letter-spacing:0;font-size:11px}.intro .label:before{width:15px}}
+@media(prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}h1,.art,.appear{animation:rise .7s ease-out both}article polyline{stroke-dasharray:1;animation:draw .9s ease-out both}}
+@keyframes rise{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+@keyframes draw{from{stroke-dashoffset:1}to{stroke-dashoffset:0}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body id="top">
+<div id="progress" aria-hidden="true"></div>
+<nav aria-label="主导航"><a href="#top" class="logo" aria-label="回到首页">JL.</a>
+<div class="links"><a href="#now">近况</a><a href="#lab">量化</a><a href="#jobs">经历</a><a href="#papers">研究</a><a href="#honors">荣誉</a><a href="#about">关于我</a><a href="#contact">联系</a></div>
+<a class="lang" href="index.html" lang="en">English ↗</a></nav>
+<header>
+<div class="art"><canvas width="1200" height="920" aria-hidden="true"></canvas><img src="portrait.jpg" alt="刘珈宁"></div>
+<div class="intro">
+<small class="label">正在寻找 2027 年暑期实习</small>
+<h1>刘珈宁<i>Jianing Liu</i></h1>
+<strong>圣路易斯华盛顿大学 · 奥林商学院</strong>
+<p>我在读量化金融硕士，做过企业信贷和股票研究。最近，我在搭建自动化交易系统，也在研究怎样让 AI 从财报中找到可核对的答案。</p>
+<div class="links"><a class="primary" href="#lab">探索作品 ↓</a><a href="resume.pdf" target="_blank" rel="noopener">英文简历 ↗</a><a href="https://www.linkedin.com/in/jianing-liu-091583426/zh">领英 ↗</a></div></div>
+<button id="motion" hidden>暂停动画</button></header>
+<div class="signature"><span>ST. LOUIS, MO</span><span>QUANTITATIVE FINANCE</span><a href="#about">ENTJ · 关于我 ↘</a></div>
+<section id="now"><small class="label">01 &nbsp; NOW</small><h2>最近在做什么</h2>
+<div class="focus-grid">
+<a href="#demo-signal"><small>01 / 交易系统</small><h3>一笔交易的成本</h3><p>把预测变成仓位之后，手续费会吃掉多少收益？我把同一套策略放在两种费率下对照。</p><b>切换交易费率 ↓</b></a>
+<a href="#demo-agent"><small>02 / AI 智能体</small><h3>追溯财报里的数字</h3><p>让智能体找出两个季度的营收，算出增长率，再把每个数字对应的原文列出来。</p><b>看计算过程 ↓</b></a>
+<a href="archive/aging.pdf"><small>03 / 机器学习</small><h3>理解模型的判断</h3><p>用 SHAP 解释 XGBoost 的预测后，我开始学习神经网络和深度学习，想知道更复杂的模型是怎么做判断的。</p><b>阅读英文论文 ↗</b></a>
+<a href="#equities"><small>04 / 商业分析</small><h3>比较不同行业</h3><p>我喜欢从利润率和资本开支读起，看一家企业靠什么赚钱，又把钱投向了哪里。</p><b>了解行业研究经历 ↓</b></a>
+</div></section>
+<section id="lab"><small class="label">02 &nbsp; QUANT LAB</small><h2>量化实验室</h2>
+<div class="lab"><aside aria-label="选择一个项目"></aside><article aria-live="polite"></article></div></section>
+<section id="jobs"><small class="label">03 &nbsp; EXPERIENCE</small><h2>从行业研究到量化金融</h2>
+<div class="job"><time>2022.09 — 2026.06</time><div><h3>MeetingData</h3>联合创始人 · 技术总监</div><p>带领团队用 LangChain 和 LangGraph 搭建研究平台，将医药行业新闻、公司公告与研报整合为可检索的知识库，支持研究摘要和风险分析。</p></div>
+<div class="job"><time>2025.01 — 2025.02</time><div><h3>浦发银行广州花都支行</h3>公司客户经理助理</div><p>分析 15 家以上企业的偿债能力，结合 Z 分数筛出 3 个需要进一步核查的案例，并跟踪 10 余家企业的贷后现金流。</p></div>
+<div class="job"><time>2024.07 — 2024.08</time><div><h3>Bitrue · 新加坡</h3>技术实习生</div><p>用 Python 监测质押投资组合，通过滚动波动率和分位数回归设定激励阈值，设计基于永续合约的 Delta 对冲策略。</p></div>
+<div class="job" id="equities"><time>2023.07 — 2023.08</time><div><h3>上海长信投资管理有限公司</h3>行业研究实习生</div><p>用 Python 整理 300 多份 A 股公告，围绕 40 余次市场事件计算异常收益，为 8 位基金经理准备研究简报。</p></div>
+<div class="job"><time>预计 2027.12 毕业</time><div><h3>圣路易斯华盛顿大学</h3>奥林商学院</div><p>金融学硕士，量化金融方向。研究兴趣包括系统化投资、组合风险和金融数据分析。</p></div>
+<div class="job"><time>2022.09 — 2026.07</time><div><h3>中国地质大学（武汉）</h3>经济学学士</div><p>GPA 3.97 / 4.00。本科期间，我从企业生产率研究入手，逐渐把计量经济学和机器学习用到实际问题中。</p></div></section>
+<section id="papers"><small class="label">04 &nbsp; RESEARCH</small><h2>论文与项目手记</h2><div class="library">
+<a class="paper" href="archive/crops.pdf" target="_blank" rel="noopener"><figure><img loading="lazy" alt="" src="archive/crops.webp"></figure><small>数学建模 · 99 页</small><h3>不确定性下的农作物种植策略</h3><p>把产量、价格与成本的波动放进同一模型，用随机规划、蒙特卡洛模拟和遗传算法比较种植方案。</p><b>打开 PDF ↗</b></a>
+<a class="paper" href="archive/mining.pdf" target="_blank" rel="noopener"><figure><img loading="lazy" alt="" src="archive/mining.webp"></figure><small>计量经济学 · 23 页</small><h3>数字化转型与矿业企业生产率</h3><p>基于 465 家企业的 3,256 条观测数据，用 Levinsohn–Petrin 法估算全要素生产率，研究数字化转型的溢出效应。</p><b>打开 PDF ↗</b></a>
+<a class="paper" href="archive/energy.pdf" target="_blank" rel="noopener"><figure><img loading="lazy" alt="" src="archive/energy.webp"></figure><small>科研结项报告 · 18 页</small><h3>数据中心能耗预测与绿色部署</h3><p>利用 Bass 扩散模型预测电力需求，再用熵权 TOPSIS 比较 31 个省级行政区的选址条件。</p><b>打开 PDF ↗</b></a>
+<a class="paper" href="archive/aging.pdf" target="_blank" rel="noopener"><figure><img loading="lazy" alt="" src="archive/aging.webp"></figure><small>英文会议论文 · 6 页</small><h3>哪些因素影响成功老龄化？</h3><p>通过 SHAP 分析年龄、养老金等因素对 XGBoost 预测的贡献。公开版已隐去部分个人信息。</p><b>打开 PDF ↗</b></a>
+<a class="paper" href="archive/statistics.pdf" target="_blank" rel="noopener"><figure><img loading="lazy" alt="" src="archive/statistics.webp"></figure><small>统计建模竞赛 · 29 页</small><h3>成功老龄化的统计建模</h3><p>以 11,670 条调查记录和 18 个变量为基础，比较 11 种分类算法，XGBoost 的准确率达到 82.21%。</p><b>打开 PDF ↗</b></a>
+<a class="paper" href="archive/helmet.pdf" target="_blank" rel="noopener"><figure><img loading="lazy" alt="" src="archive/helmet.webp"></figure><small>创新大赛 · 10 页精选</small><h3>经纬地盔 · 智能安全帽</h3><p>结合卫星定位、超宽带和惯性导航，通过三维建筑模型识别施工现场的危险区域。</p><b>打开 PDF ↗</b></a>
+</div></section>
+<section id="honors"><small class="label">05 &nbsp; HONORS</small><h2>奖学金与竞赛荣誉</h2>
+<div class="awards"><div><h3>奖学金</h3><p>奥林商学院院长奖学金<br>中国地质大学（武汉）校长奖学金、院士奖学金</p></div>
+<div><h3>数学建模</h3><p>华数杯全国大学生数学建模竞赛一等奖<br>美国大学生数学建模竞赛 H 奖</p></div>
+<div><h3>创新与统计</h3><p>中国国际大学生创新大赛湖北省银奖<br>全国大学生统计建模大赛湖北省三等奖</p></div></div>
+<img src="archive/honors.jpg" alt="18 张荣誉证书拼图，个人信息已作模糊处理" loading="lazy"></section>
+<section id="about"><small class="label">06 &nbsp; ABOUT ME</small><h2>模型之外的我</h2>
+<div class="split"><div><h3>自学、动手、复盘</h3><p>我是 ENTJ，习惯自己定目标，先做出一个能用的小版本，再回头看哪些判断和结果不一样。我喜欢这种有节奏的自学方式，也愿意给自己留出反思的时间。</p><p>最近在筹备一个个人 Vibe Coding 小项目，正在挑选最想先解决的问题。</p><a href="#contact">一起聊聊想法 ↓</a></div>
+<div><h3>滑雪、跳舞，也会安静地画画</h3><p>平时喜欢运动，尤其是滑雪和舞蹈。慢下来的时候，我喜欢画画、读书、看电影。最近有什么让你念念不忘的书或电影吗？</p><a href="mailto:ljianing@wustl.edu?subject=书影音推荐">给我推荐一部作品 ↗</a></div></div></section>
+<footer id="contact"><small class="label">07 &nbsp; CONTACT</small><h2>和我联系</h2><a class="email" href="mailto:ljianing@wustl.edu">ljianing@wustl.edu ↗</a>
+<div class="links"><a href="tel:+8615623726811">+86 156 2372 6811</a><a href="https://www.linkedin.com/in/jianing-liu-091583426/zh">领英 ↗</a><a href="https://github.com/camellia127new-hub/camellia127new-hub.github.io">GitHub ↗</a><a href="https://www.instagram.com/ning_jenie/">Instagram ↗</a><button id="wechat">微信 <span>JNCamella0217</span> · <b aria-live="polite">复制</b></button></div>
+<div class="bar"><a href="resume.pdf" download>下载英文简历 ↓</a><a href="index.html">English ↗</a><a href="#top">回到顶部 ↑</a></div></footer>
+<script src="data.js"></script><script>
+const copyZH={
+signal:['AI 量化交易系统','用过去一年的数据训练岭回归模型，每 21 个交易日重新估计一次。切换费率，观察频繁调仓如何影响多空策略的净收益。'],
+factors:['多因子选股','结合动量、短期反转和低波动因子，每 21 个交易日从 24 只模拟股票中选出 6 只，检验当期排名与未来收益的相关性。'],
+allocation:['投资组合优化','对协方差矩阵做收缩估计，用投影梯度下降寻找最小方差组合。单只股票的目标权重不超过 12%。'],
+risk:['金融风险管理','用过去 252 个交易日估算 97.5% 置信水平下的单日风险价值和条件风险价值，并模拟市场普跌与波动率冲击。'],
+policy:['强化学习交易策略','模型通过 Q 学习决定持有现金还是模拟指数。用前 504 个交易日训练，再固定策略测试，观察它在新行情中的表现。'],
+agent:['AI 金融研究智能体','这个原型从四份虚构披露材料中检索相关段落，再用计算器核对营收变化。Atlas 一季度营收为 1 亿美元，二季度为 1.18 亿美元。下方列出计算依据。']}
+for(const [k,[title,note]] of Object.entries(copyZH))Object.assign(studies[k],{title,note})
+
+const $=s=>document.querySelector(s),c=$('canvas'),ctx=c.getContext('2d')
+function surface(offset=0){
+ ctx.clearRect(0,0,1200,920)
+ for(let j=0;j<=90;j++){
+ ctx.beginPath()
+ for(let i=0;i<=180;i++){
+ let x=i/90-1,y=j/45-1,z=310*Math.exp(-3*(x*x+y*y))*Math.sin(4*x+2*y+offset)+95*Math.cos(4*y-2*x+offset)
+ ctx.lineTo(590+410*x+158*y,470+185*y-96*x-z)
+ }
+ ctx.strokeStyle='hsl('+(342+j/6)+' 50% '+(48+j*.22)+'%)';ctx.lineWidth=1.9;ctx.stroke()
+ }}
+const motion=$('#motion'), reduce=matchMedia('(prefers-reduced-motion: reduce)')
+let visible=false,paused=false,frame=0,last=0,phase=0,target=0,shift=0
+function tick(now){
+ if(now-last>=40){
+  phase+=Math.min(75,now-last)*.00045
+  shift+=(target-shift)*.12
+  surface(phase+shift)
+  last=now
+ }
+ frame=requestAnimationFrame(tick)
+}
+function sync(){
+ cancelAnimationFrame(frame)
+ motion.hidden=reduce.matches
+ motion.textContent=paused?'▷ 播放':'Ⅱ 暂停'
+ motion.setAttribute('aria-label',paused?'播放背景动画':'暂停背景动画')
+ if(reduce.matches)surface(0)
+ else if(visible&&!paused&&!document.hidden)frame=requestAnimationFrame(tick)
+}
+surface()
+new IntersectionObserver(([entry])=>{visible=entry.isIntersecting;sync()}).observe($('header'))
+motion.onclick=()=>{paused=!paused;sync()}
+reduce.addEventListener('change',sync)
+document.addEventListener('visibilitychange',sync)
+$('header').onpointermove=e=>{target=(e.clientX/innerWidth-.5)*1.8}
+$('header').onpointerleave=()=>{target=0}
+const reveal=new IntersectionObserver(entries=>entries.forEach(entry=>{
+ if(entry.isIntersecting){entry.target.classList.add('appear');reveal.unobserve(entry.target)}
+}))
+document.querySelectorAll('section h2,.paper,.awards>div').forEach(el=>reveal.observe(el))
+function progress(){
+ const span=document.documentElement.scrollHeight-innerHeight
+ $('#progress').style.transform='scaleX('+Math.max(0,Math.min(1,scrollY/Math.max(1,span)))+')'
+}
+addEventListener('scroll',progress,{passive:true});addEventListener('resize',progress);progress()
+const pct=x=>(100*x).toFixed(2)+'%'
+function chart(a,b){
+ let min=Math.min(...a,...b),max=Math.max(...a,...b)
+ return '<svg viewBox="0 0 500 125" role="img" aria-label="模拟数据走势">'+[a,b].map((arr,j)=>'<polyline pathLength="1" fill="none" stroke="'+(j?'#ffda93':'#f8a4b9')+'" stroke-width="2" points="'+arr.map((v,i)=>[500*i/(arr.length-1),120-115*(v-min)/(max-min)]).join(' ')+'"/>').join('')+'</svg>'
+}
+
+function inspectChart(d,m){
+ const svg=$('article svg'),risk=!m
+ if(!svg)return
+ const paths=m?[m.path,d.equal.path]:[0,1].map(j=>d.risk_path.map(row=>row[j]))
+ const end=paths[0].length-1
+ const caption=document.createElement('output')
+ caption.className='trace'
+ caption.setAttribute('aria-live','off')
+ svg.after(caption)
+ svg.setAttribute('tabindex','0')
+ svg.setAttribute('role','slider')
+ svg.setAttribute('aria-label','每五个交易日采样，使用左右方向键查看数据')
+ svg.setAttribute('aria-valuemin','0');svg.setAttribute('aria-valuemax',end)
+ svg.insertAdjacentHTML('beforeend','<g pointer-events="none"><line y1="0" y2="125" stroke="#ffffff80" stroke-dasharray="3 3"/><circle r="4" fill="#f8a4b9"/><circle r="4" fill="#ffda93"/></g>')
+ let index=end
+ function select(n){
+  index=Math.max(0,Math.min(end,n))
+  const x=500*index/end
+  svg.querySelector('g').setAttribute('transform','translate('+x+' 0)')
+  svg.querySelectorAll('circle').forEach((dot,i)=>dot.setAttribute('cy',svg.querySelectorAll('polyline')[i].points.getItem(index).y))
+  const [a,b]=paths.map(arr=>pct(arr[index]-(risk?0:1)))
+  caption.textContent='交易日 '+(5*index+(risk?1:0))+' · '+(risk?'VaR '+a+' / CVaR '+b:'模型 '+a+' / 等权 '+b)
+  svg.setAttribute('aria-valuenow',index);svg.setAttribute('aria-valuetext',caption.textContent)
+ }
+ svg.onpointerdown=svg.onpointermove=e=>{const box=svg.getBoundingClientRect();select(Math.round(end*(e.clientX-box.left)/box.width))}
+ svg.onkeydown=e=>{
+  const keys={ArrowLeft:index-1,ArrowRight:index+1,Home:0,End:end}
+  if(Object.hasOwn(keys,e.key)){e.preventDefault();select(keys[e.key])}
+ }
+ select(0)
+}
+function show(k,cost='model'){
+ let d=studies[k],m=d[cost],panel=$('article')
+ document.querySelectorAll('aside button').forEach(b=>b.setAttribute('aria-pressed',b.id===k))
+ let out=m?`交易费率 <select aria-label="模型交易费率"><option value="model">3 个基点</option><option value="expensive">10 个基点</option></select>${chart(m.path,d.equal.path)}<span style="color:#f8a4b9">模型 ${pct(m.total_return)}</span> · <span style="color:#ffda93">等权基准（3 个基点） ${pct(d.equal.total_return)}</span><p>756 个交易日 · 累计收益<br>最大回撤 ${pct(m.drawdown)} · 累计换手 ${m.turnover.toFixed(1)}×</p>`:k==='risk'?`${chart(...[0,1].map(i=>d.risk_path.map(v=>v[i])))}<span style="color:#f8a4b9">VaR ${pct(d.VaR)}</span> · <span style="color:#ffda93">CVaR ${pct(d.CVaR)}</span><p>${d.breaches} 次超出风险阈值（共 756 个交易日）</p>`:`<h3>Atlas 营收环比增长 · ${pct(d.growth)}</h3>${d.sources.map(id=>'<p>['+id+'] '+d.evidence[id]+'</p>').join('')}`
+ panel.innerHTML=`<small>模拟数据 &nbsp; / &nbsp; 研究演示</small><h3>${d.title}</h3><p>${d.note}</p>${out}<a href="https://github.com/camellia127new-hub/camellia127new-hub.github.io/tree/main/projects/${k}">查看源码 ↗</a>`
+ inspectChart(d,m)
+ if(m){$('select').value=cost;$('select').onchange=e=>{show(k,e.target.value);$('select').focus()}}
+}
+Object.entries(studies).forEach(([k,d],i)=>{
+ let b=document.createElement('button');b.id=k;b.innerHTML='<small>0'+(i+1)+'</small>'+d.title;b.onclick=()=>{history.replaceState(null,'','#demo-'+k);show(k);if(innerWidth<=800)$('article').scrollIntoView({block:'start'})};$('aside').append(b)
+})
+function openDemo(){
+ const id=location.hash.slice(6)
+ if(!location.hash.startsWith('#demo-')||!Object.hasOwn(studies,id))return false
+ show(id)
+ requestAnimationFrame(()=>$(innerWidth<=800?'article':'#lab').scrollIntoView({block:'start'}))
+ return true
+}
+if(!openDemo())show('signal')
+addEventListener('hashchange',openDemo)
+document.querySelectorAll('.focus-grid a[href^="#demo-"]').forEach(link=>{
+ link.onclick=e=>{if(link.hash===location.hash){e.preventDefault();openDemo()}}
+})
+$('#wechat').onclick=async()=>{
+ const id=$('#wechat span'),label=$('#wechat b')
+ try{await navigator.clipboard.writeText(id.textContent);label.textContent='已复制'}
+ catch{const r=document.createRange();r.selectNodeContents(id);const sel=window.getSelection();sel.removeAllRanges();sel.addRange(r);label.textContent='请手动复制'}
+ setTimeout(()=>label.textContent='复制',2500)
+}
+</script></body></html>
